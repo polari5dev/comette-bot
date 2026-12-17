@@ -1,0 +1,13 @@
+/TOKEN
+/GUILD_ID
+/project.notes
+/db/
+/.venv/
+__pycache__/
+*.py[cod]
+/test/
+
+/src/config/config.json
+config.json
+*.secret.json
+.env

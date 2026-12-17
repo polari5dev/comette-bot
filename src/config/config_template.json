@@ -1,0 +1,7 @@
+{
+  "sensitive": {
+    "Token": "YOUR__BOT_TOKEN_HERE",
+    "Guild": "YOUR_GUILD_ID_HERE"
+  },
+  "More": "goes here..."
+}

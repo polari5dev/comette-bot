@@ -1,0 +1,12 @@
+{
+  "template1": {
+    "fart": "poo",
+    "poo": "fart"
+  },
+  "template2": {
+    "foo": "bar"
+  },
+  "template3": {
+    "foobar": "barfoo"
+  }
+}
